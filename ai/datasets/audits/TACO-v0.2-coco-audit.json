@@ -1,0 +1,450 @@
+{
+  "annotation_file": "ai\\datasets\\raw\\TACO\\v0.2\\extracted\\TACO\\data\\annotations.json",
+  "image_root": "ai\\datasets\\raw\\TACO\\v0.2\\extracted\\TACO\\data",
+  "images_declared": 715,
+  "images_present_and_readable": 715,
+  "annotations": 2152,
+  "categories": [
+    {
+      "supercategory": "Aluminium foil",
+      "id": 0,
+      "name": "Aluminium foil"
+    },
+    {
+      "supercategory": "Battery",
+      "id": 1,
+      "name": "Battery"
+    },
+    {
+      "supercategory": "Blister pack",
+      "id": 2,
+      "name": "Aluminium blister pack"
+    },
+    {
+      "supercategory": "Blister pack",
+      "id": 3,
+      "name": "Carded blister pack"
+    },
+    {
+      "supercategory": "Bottle",
+      "id": 4,
+      "name": "Other plastic bottle"
+    },
+    {
+      "supercategory": "Bottle",
+      "id": 5,
+      "name": "Plastic drink bottle"
+    },
+    {
+      "supercategory": "Bottle",
+      "id": 6,
+      "name": "Glass bottle"
+    },
+    {
+      "supercategory": "Bottle cap",
+      "id": 7,
+      "name": "Plastic bottle cap"
+    },
+    {
+      "supercategory": "Bottle cap",
+      "id": 8,
+      "name": "Metal bottle cap"
+    },
+    {
+      "supercategory": "Broken glass",
+      "id": 9,
+      "name": "Broken glass"
+    },
+    {
+      "supercategory": "Can",
+      "id": 10,
+      "name": "Food Can"
+    },
+    {
+      "supercategory": "Can",
+      "id": 11,
+      "name": "Aerosol"
+    },
+    {
+      "supercategory": "Can",
+      "id": 12,
+      "name": "Drink can"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 13,
+      "name": "Toilet tube"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 14,
+      "name": "Other carton"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 15,
+      "name": "Egg carton"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 16,
+      "name": "Drink carton"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 17,
+      "name": "Corrugated carton"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 18,
+      "name": "Meal carton"
+    },
+    {
+      "supercategory": "Carton",
+      "id": 19,
+      "name": "Pizza box"
+    },
+    {
+      "supercategory": "Cup",
+      "id": 20,
+      "name": "Paper cup"
+    },
+    {
+      "supercategory": "Cup",
+      "id": 21,
+      "name": "Disposable plastic cup"
+    },
+    {
+      "supercategory": "Cup",
+      "id": 22,
+      "name": "Foam cup"
+    },
+    {
+      "supercategory": "Cup",
+      "id": 23,
+      "name": "Glass cup"
+    },
+    {
+      "supercategory": "Cup",
+      "id": 24,
+      "name": "Other plastic cup"
+    },
+    {
+      "supercategory": "Food waste",
+      "id": 25,
+      "name": "Food waste"
+    },
+    {
+      "supercategory": "Glass jar",
+      "id": 26,
+      "name": "Glass jar"
+    },
+    {
+      "supercategory": "Lid",
+      "id": 27,
+      "name": "Plastic lid"
+    },
+    {
+      "supercategory": "Lid",
+      "id": 28,
+      "name": "Metal lid"
+    },
+    {
+      "supercategory": "Other plastic",
+      "id": 29,
+      "name": "Other plastic"
+    },
+    {
+      "supercategory": "Paper",
+      "id": 30,
+      "name": "Magazine paper"
+    },
+    {
+      "supercategory": "Paper",
+      "id": 31,
+      "name": "Tissues"
+    },
+    {
+      "supercategory": "Paper",
+      "id": 32,
+      "name": "Wrapping paper"
+    },
+    {
+      "supercategory": "Paper",
+      "id": 33,
+      "name": "Normal paper"
+    },
+    {
+      "supercategory": "Paper bag",
+      "id": 34,
+      "name": "Paper bag"
+    },
+    {
+      "supercategory": "Paper bag",
+      "id": 35,
+      "name": "Plastified paper bag"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 36,
+      "name": "Plastic Film"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 37,
+      "name": "Six pack rings"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 38,
+      "name": "Garbage bag"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 39,
+      "name": "Other plastic wrapper"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 40,
+      "name": "Single-use carrier bag"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 41,
+      "name": "Polypropylene bag"
+    },
+    {
+      "supercategory": "Plastic bag & wrapper",
+      "id": 42,
+      "name": "Crisp packet"
+    },
+    {
+      "supercategory": "Plastic container",
+      "id": 43,
+      "name": "Spread tub"
+    },
+    {
+      "supercategory": "Plastic container",
+      "id": 44,
+      "name": "Tupperware"
+    },
+    {
+      "supercategory": "Plastic container",
+      "id": 45,
+      "name": "Disposable food container"
+    },
+    {
+      "supercategory": "Plastic container",
+      "id": 46,
+      "name": "Foam food container"
+    },
+    {
+      "supercategory": "Plastic container",
+      "id": 47,
+      "name": "Other plastic container"
+    },
+    {
+      "supercategory": "Plastic glooves",
+      "id": 48,
+      "name": "Plastic glooves"
+    },
+    {
+      "supercategory": "Plastic utensils",
+      "id": 49,
+      "name": "Plastic utensils"
+    },
+    {
+      "supercategory": "Pop tab",
+      "id": 50,
+      "name": "Pop tab"
+    },
+    {
+      "supercategory": "Rope & strings",
+      "id": 51,
+      "name": "Rope & strings"
+    },
+    {
+      "supercategory": "Scrap metal",
+      "id": 52,
+      "name": "Scrap metal"
+    },
+    {
+      "supercategory": "Shoe",
+      "id": 53,
+      "name": "Shoe"
+    },
+    {
+      "supercategory": "Squeezable tube",
+      "id": 54,
+      "name": "Squeezable tube"
+    },
+    {
+      "supercategory": "Straw",
+      "id": 55,
+      "name": "Plastic straw"
+    },
+    {
+      "supercategory": "Straw",
+      "id": 56,
+      "name": "Paper straw"
+    },
+    {
+      "supercategory": "Styrofoam piece",
+      "id": 57,
+      "name": "Styrofoam piece"
+    },
+    {
+      "supercategory": "Unlabeled litter",
+      "id": 58,
+      "name": "Unlabeled litter"
+    },
+    {
+      "supercategory": "Cigarette",
+      "id": 59,
+      "name": "Cigarette"
+    }
+  ],
+  "duplicate_image_ids": 0,
+  "duplicate_annotation_ids": 0,
+  "missing_images": [],
+  "corrupt_images": [],
+  "images_without_annotations": [],
+  "annotations_with_missing_image_reference": [],
+  "invalid_polygon_annotations": [],
+  "rle_or_other_non_polygon_annotations": [],
+  "class_instance_counts": {
+    "Aerosol": 10,
+    "Aluminium blister pack": 3,
+    "Aluminium foil": 49,
+    "Battery": 1,
+    "Broken glass": 3,
+    "Carded blister pack": 0,
+    "Cigarette": 325,
+    "Corrugated carton": 23,
+    "Crisp packet": 30,
+    "Disposable food container": 26,
+    "Disposable plastic cup": 49,
+    "Drink can": 128,
+    "Drink carton": 26,
+    "Egg carton": 7,
+    "Foam cup": 5,
+    "Foam food container": 11,
+    "Food Can": 32,
+    "Food waste": 8,
+    "Garbage bag": 15,
+    "Glass bottle": 41,
+    "Glass cup": 3,
+    "Glass jar": 6,
+    "Magazine paper": 10,
+    "Meal carton": 19,
+    "Metal bottle cap": 26,
+    "Metal lid": 7,
+    "Normal paper": 42,
+    "Other carton": 46,
+    "Other plastic": 131,
+    "Other plastic bottle": 22,
+    "Other plastic container": 1,
+    "Other plastic cup": 1,
+    "Other plastic wrapper": 81,
+    "Paper bag": 16,
+    "Paper cup": 41,
+    "Paper straw": 3,
+    "Pizza box": 2,
+    "Plastic Film": 146,
+    "Plastic bottle cap": 103,
+    "Plastic drink bottle": 158,
+    "Plastic glooves": 2,
+    "Plastic lid": 40,
+    "Plastic straw": 57,
+    "Plastic utensils": 19,
+    "Plastified paper bag": 0,
+    "Polypropylene bag": 0,
+    "Pop tab": 57,
+    "Rope & strings": 13,
+    "Scrap metal": 3,
+    "Shoe": 5,
+    "Single-use carrier bag": 25,
+    "Six pack rings": 4,
+    "Spread tub": 7,
+    "Squeezable tube": 5,
+    "Styrofoam piece": 44,
+    "Tissues": 14,
+    "Toilet tube": 5,
+    "Tupperware": 3,
+    "Unlabeled litter": 191,
+    "Wrapping paper": 2
+  },
+  "class_image_counts": {
+    "Aerosol": 10,
+    "Aluminium blister pack": 3,
+    "Aluminium foil": 30,
+    "Battery": 1,
+    "Broken glass": 2,
+    "Cigarette": 102,
+    "Corrugated carton": 16,
+    "Crisp packet": 27,
+    "Disposable food container": 25,
+    "Disposable plastic cup": 42,
+    "Drink can": 89,
+    "Drink carton": 23,
+    "Egg carton": 6,
+    "Foam cup": 5,
+    "Foam food container": 10,
+    "Food Can": 18,
+    "Food waste": 7,
+    "Garbage bag": 10,
+    "Glass bottle": 32,
+    "Glass cup": 3,
+    "Glass jar": 4,
+    "Magazine paper": 3,
+    "Meal carton": 18,
+    "Metal bottle cap": 22,
+    "Metal lid": 5,
+    "Normal paper": 38,
+    "Other carton": 37,
+    "Other plastic": 85,
+    "Other plastic bottle": 18,
+    "Other plastic container": 1,
+    "Other plastic cup": 1,
+    "Other plastic wrapper": 66,
+    "Paper bag": 14,
+    "Paper cup": 38,
+    "Paper straw": 3,
+    "Pizza box": 2,
+    "Plastic Film": 120,
+    "Plastic bottle cap": 86,
+    "Plastic drink bottle": 116,
+    "Plastic glooves": 2,
+    "Plastic lid": 37,
+    "Plastic straw": 50,
+    "Plastic utensils": 15,
+    "Pop tab": 43,
+    "Rope & strings": 12,
+    "Scrap metal": 3,
+    "Shoe": 4,
+    "Single-use carrier bag": 22,
+    "Six pack rings": 3,
+    "Spread tub": 7,
+    "Squeezable tube": 4,
+    "Styrofoam piece": 31,
+    "Tissues": 11,
+    "Toilet tube": 3,
+    "Tupperware": 3,
+    "Unlabeled litter": 90,
+    "Wrapping paper": 2
+  },
+  "class_balance": {
+    "classes": 60,
+    "classes_without_instances": [
+      "Carded blister pack",
+      "Plastified paper bag",
+      "Polypropylene bag"
+    ],
+    "min_nonzero_instances": 1,
+    "max_instances": 325,
+    "max_to_min_nonzero_ratio": 325.0
+  },
+  "exact_duplicate_image_groups": []
+}

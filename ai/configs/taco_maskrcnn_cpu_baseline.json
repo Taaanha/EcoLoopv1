@@ -1,0 +1,15 @@
+{
+  "seed": 20261225,
+  "split": {"train": 0.8, "validation": 0.1, "test": 0.1},
+  "epochs": 5,
+  "batch_size": 1,
+  "learning_rate": 0.002,
+  "weight_decay": 0.0001,
+  "min_image_size": 512,
+  "max_image_size": 768,
+  "num_workers": 0,
+  "max_train_images": null,
+  "pretrained_weights_candidate": "TorchVision Mask R-CNN ResNet-50 FPN COCO V1",
+  "pretrained_weights_license_status": "hold: COCO terms require following Flickr terms; review checkpoint use before download",
+  "note": "Initial CPU baseline only. TACO has no official train/validation/test split; the script creates a deterministic image-level split and records it. Inspect a timed run before choosing full training duration."
+}

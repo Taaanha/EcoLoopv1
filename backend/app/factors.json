@@ -1,0 +1,16 @@
+{
+  "co2e_avoided_kg_per_kg": {"Organic": 0.5, "Recyclable": 0.2, "Non-recyclable": 0.0},
+  "food_rescue_kg_co2e_per_kg": 1.5,
+  "household_savings_per_kg": 80,
+  "currency": "BDT",
+  "assumption": "Illustrative demonstration factors only. Replace with locally validated, sourced factors before operational use; estimates are not measured emissions.",
+  "co2e_uncertainty_factors_kg_per_kg": {
+    "Organic": {"low": 0.35, "base": 0.5, "high": 0.65},
+    "Food rescue": {"low": 1.05, "base": 1.5, "high": 1.95}
+  },
+  "eligible_organic_recovery_fraction": 0.25,
+  "spatial_grid_degrees": 0.01,
+  "named_zone_area_km2": 1.0,
+  "hotspot_volume_weight": 0.7,
+  "hotspot_density_weight": 0.3
+}

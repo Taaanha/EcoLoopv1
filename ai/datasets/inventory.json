@@ -1,0 +1,100 @@
+{
+  "inventory_version": 1,
+  "updated_at": "2026-12-25",
+  "root": "E:/EcoLoop/ai/datasets",
+  "datasets": [
+    {
+      "id": "taco",
+      "name": "TACO: Trash Annotations in Context",
+      "version": "1.0",
+      "source": "https://zenodo.org/records/3587843",
+      "download_url": "https://zenodo.org/api/records/3587843/files/TACO.zip/content",
+      "license": "CC BY 4.0",
+      "task": "instance_segmentation",
+      "annotation_format": "COCO",
+      "official_split": null,
+      "access_status": "partial local archive; expected byte count and checksum not met; not usable",
+      "archive": "raw/TACO/v1.0/TACO.zip",
+      "expected_archive_bytes": 2719810615,
+      "expected_md5": "e9149407d883e21a8d224feef8210920",
+      "sha256": null,
+      "audit_status": "not audited; partial archive must be reacquired or completed before verification"
+    },
+    {
+      "id": "taco-v0.2",
+      "name": "TACO: Trash Annotations in Context (older snapshot)",
+      "version": "0.2",
+      "source": "https://zenodo.org/records/3354286",
+      "license": "CC BY 4.0",
+      "task": "instance_segmentation",
+      "annotation_format": "COCO",
+      "official_split": null,
+      "access_status": "downloaded and checksum/ZIP verified; retained as source version snapshot",
+      "archive": "raw/TACO/v0.2/TACO.zip",
+      "expected_archive_bytes": 1110286487,
+      "expected_md5": "5c674548402b142d5a27a1f7b6a653f3",
+      "sha256": "d2aaa74a415fec447ab7a2a31237f9b545ec44729295b898bf6960fdfde32377",
+      "zip_members": 1038,
+      "uncompressed_bytes": 1126718331,
+      "audit_status": "715 readable images / 2,152 valid polygons / 60 classes; no missing/corrupt files, bad references, invalid polygons, or exact duplicates; 3 classes have zero instances and nonzero class counts range 1-325 (325:1 imbalance)",
+      "split_file": "splits/taco-v0.2-seed20261225.json",
+      "training_smoke_test": "one image, one epoch from random initialization; 16.8 seconds; not a model evaluation"
+    },
+    {
+      "id": "bwisd",
+      "name": "Bangladesh Waste Instance Segmentation Dataset",
+      "version": "1",
+      "source": "https://data.mendeley.com/datasets/9s7tbyg9h2/1",
+      "license": "CC BY 4.0",
+      "task": "instance_segmentation",
+      "annotation_format": "COCO polygons",
+      "official_split": "70/20/10 (source reports augmented training data separately)",
+      "access_status": "held: official Mendeley file API returned HTTP 401 without authentication",
+      "audit_status": "metadata reviewed; archive not acquired"
+    },
+    {
+      "id": "wastesegcluster",
+      "name": "WasteSegCluster",
+      "version": "4",
+      "source": "https://data.mendeley.com/datasets/3wnf3n242s/4",
+      "license": "CC BY 4.0",
+      "task": "instance_segmentation",
+      "annotation_format": "COCO polygons",
+      "official_split": null,
+      "access_status": "held: official Mendeley file API requires authentication",
+      "audit_status": "metadata reviewed; archive not acquired"
+    },
+    {
+      "id": "bdwaste",
+      "name": "BDWaste",
+      "version": "1",
+      "source": "https://data.mendeley.com/datasets/96g5pgfnfw/1",
+      "license": "CC BY 4.0",
+      "task": "image_classification",
+      "annotation_format": "image-level labels; no segmentation masks",
+      "official_split": null,
+      "access_status": "held: official Mendeley file API requires authentication",
+      "audit_status": "metadata reviewed; archive not acquired"
+    },
+    {
+      "id": "zerowaste",
+      "name": "ZeroWaste",
+      "source": "https://github.com/dbash/zerowaste",
+      "license": "CC BY-NC 4.0",
+      "task": "instance_segmentation",
+      "access_status": "excluded pending noncommercial-only project scope; not downloaded",
+      "audit_status": "license restriction recorded"
+    },
+    {
+      "id": "trashcan",
+      "name": "TrashCan 1.0",
+      "version": "1.0",
+      "source": "https://conservancy.umn.edu/handle/11299/214865",
+      "license": "Official lab page does not state a license; dataset documentation reports academic teaching/research use and requires JAMSTEC permission for commercial image use",
+      "task": "underwater instance segmentation",
+      "annotation_format": "bitmap masks",
+      "access_status": "held: no download until applicable terms are confirmed; marine domain has low fit for initial household/municipal model",
+      "audit_status": "source and 7,212-image description reviewed; not acquired"
+    }
+  ]
+}

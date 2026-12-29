@@ -1,0 +1,30 @@
+{
+  "registry_version": 1,
+  "models": [
+    {
+      "id": "torchvision-maskrcnn-resnet50-fpn-coco-v1",
+      "role": "candidate instance segmentation initializer",
+      "architecture_source": "https://github.com/pytorch/vision",
+      "architecture_license": "BSD-3-Clause",
+      "weight_source": "https://download.pytorch.org/models/maskrcnn_resnet50_fpn_coco-bf2d0c1e.pth",
+      "weight_source_record": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.detection.maskrcnn_resnet50_fpn.html",
+      "published_reference_metrics": {"dataset": "COCO val2017", "box_map": 37.9, "mask_map": 34.6},
+      "published_size_mb": 169.84,
+      "published_parameters": 44401393,
+      "published_gflops": 134.38,
+      "license_status": "hold: TorchVision warns that pretrained weights may have terms derived from training data; COCO requires users to follow Flickr terms. Review applicable weight and source-image terms before downloading or using.",
+      "download_status": "not downloaded",
+      "training_status": "training smoke test: one image, one epoch, random initialization only",
+      "ecoloop_evaluation": "not evaluated; smoke-test checkpoint is not suitable for predictions"
+    },
+    {
+      "id": "watersplash-waste-classification-vit",
+      "role": "existing EcoLoop image classifier",
+      "source": "https://huggingface.co/watersplash/waste-classification",
+      "license_status": "no license is declared on the Hugging Face model card; verify terms before redistribution or commercial use",
+      "status": "existing integration preserved; no new weights downloaded in this phase",
+      "published_accuracy": "model card reports 98%; not independently verified by EcoLoop",
+      "training_data_source": "https://www.kaggle.com/datasets/mostafaabla/garbage-classification"
+    }
+  ]
+}

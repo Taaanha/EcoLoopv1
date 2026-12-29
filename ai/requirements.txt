@@ -1,0 +1,6 @@
+# AI-only dependencies. Keep these separate from the production FastAPI set
+# until a trained segmentation artifact is accepted for serving.
+torch>=2.14,<3
+torchvision==0.29.2
+Pillow>=10,<14
+pycocotools>=2.0.10
